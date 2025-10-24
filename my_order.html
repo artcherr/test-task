@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мой заказ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/normalize.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/media.css">
+</head>
+
+<body>
+
+  <div style="height: 65px;"></div>
+
+  <header class="order-header">
+    <div class="order-header__bar appbar">
+      <button class="order-header__btn appbar__btn btn-reset" aria-label="Назад">
+        <svg class="order-header__icon appbar__icon" width="16" height="14" viewBox="0 0 16 14" fill="none"
+          xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M6.36904 0.224373C6.76184 -0.0959775 7.34084 -0.0733776 7.70694 0.292732C8.07304 0.658852 8.09564 1.23785 7.77534 1.63063L7.70694 1.7068L3.41398 5.9998H14.9999L15.1024 6.0046C15.6065 6.056 15.9999 6.4821 15.9999 6.9998C15.9999 7.5174 15.6065 7.9436 15.1024 7.9949L14.9999 7.9998H3.41398L7.70694 12.2927L7.77534 12.3689C8.09564 12.7617 8.07304 13.3407 7.70694 13.7068C7.34084 14.0729 6.76184 14.0955 6.36904 13.7752L6.29284 13.7068L0.292879 7.7068C-0.0976312 7.3163 -0.0976213 6.6833 0.292879 6.2927L6.29284 0.292732L6.36904 0.224373Z"
+            fill="#828899" />
+        </svg>
+      </button>
+      <h1 class="order-header__title  appbar__title title">Мой заказ</h1>
+    </div>
+  </header>
+
+  <main class="order-content page-content">
+    <section class="total-section" aria-label="Итого">
+      <div class="title-wrapper total-title__wrapper section__header">
+        <h2 class="total-section__title section__title title">Итого</h2>
+        <span class="total-section__amount descr">3 850 с</span>
+      </div>
+      <div class="total-section__container section__container">
+        <ul class="list-reset total-section__list list-rows">
+          <li class="total-section__item">
+            <span class="total-section__label">Сумма заказа</span>
+            <span class="total-section__value">3 500 с</span>
+          </li>
+          <li class="total-section__item">
+            <span class="total-section__label">Обслуживание 10%</span>
+            <span class="total-section__value">350 с</span>
+          </li>
+          <li class="total-section__item">
+            <span class="total-section__label">Чаевые</span>
+            <span class="total-section__value">0 с</span>
+          </li>
+        </ul>
+        <button class="total-section__tips btn-primary btn-reset">
+          <svg width="22" height="19" viewBox="0 0 22 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M10.3643 18.3936C10.6016 18.5358 10.8984 18.5358 11.1357 18.3936C11.4161 18.2137 12.2637 17.6696 12.7412 17.3369C13.6949 16.6724 14.9705 15.7232 16.249 14.585C17.5243 13.4496 18.8228 12.1087 19.8076 10.6602C20.7877 9.2185 21.5 7.6065 21.5 5.94434C21.4999 2.70202 19.0984 0 15.75 0C14.1582 0 12.6162 0.51268 10.75 2.21484C8.8838 0.51268 7.34184 0 5.75 0C2.40156 0 5e-05 2.70202 0 5.94434C0 7.6065 0.71225 9.2185 1.69238 10.6602C2.67725 12.1087 3.97567 13.4496 5.25098 14.585C6.52947 15.7232 7.80506 16.6724 8.7588 17.3369C9.2363 17.6696 10.0839 18.2137 10.3643 18.3936Z"
+              fill="white" />
+          </svg>
+          Добавить чаевые
+        </button>
+      </div>
+    </section>
+
+
+    <section class="details-section section">
+      <div class="title-wrapper details-title__wrapper section__header">
+        <h2 class="details-section__title section__title title">12 позиций</h2>
+        <span class="details-section__amount descr">1 500 с</span>
+      </div>
+      <div class="details-section__container section__container">
+        <div class="details-section__wrap">
+          <ul class="details-section__list list-rows list-reset">
+            <li class="details-section__item row">
+              <img class="details-section__img row__media" src="./img/details_order_1.png" alt="Тропиканка" width="68"
+                height="68" />
+              <div class="details-section__info row__body row__body">
+                <h3 class="details-section__name row__name title">Тропиканка</h3>
+                <span class="details-section__price">200&nbsp;c &middot; 2&nbsp;шт.</span>
+              </div>
+              <div class="details-section__action row__action">
+                <span class="details-section__total">400&nbsp;с</span>
+              </div>
+            </li>
+
+            <li class="details-section__item row">
+              <img class="details-section__img row__media" src="./img/details_order_1.png" alt="Чизбургер с курицей"
+                width="68" height="68" />
+              <div class="details-section__info row__body row__body">
+                <h3 class="details-section__name row__name title">Чизбургер с курицей</h3>
+                <span class="details-section__price">200&nbsp;c &middot; 2&nbsp;шт.</span>
+              </div>
+              <div class="details-section__action row__action">
+                <span class="details-section__total">400&nbsp;с</span>
+              </div>
+            </li>
+            <li class="details-section__item row">
+              <img class="details-section__img row__media" src="./img/hot_dishes_3.png" alt="Бургер говяжий" width="68"
+                height="68" />
+              <div class="details-section__info row__body">
+                <h3 class="details-section__name row__name title">Бургер говяжий</h3>
+                <span class="details-section__price">200&nbsp;c &middot; 2&nbsp;шт.</span>
+              </div>
+              <div class="details-section__action row__action">
+                <span class="details-section__total">400&nbsp;с</span>
+              </div>
+            </li>
+
+            <li class="details-section__item row">
+              <img class="details-section__img row__media" src="./img/hot_dishes_2.png"
+                alt="Тибон рибай стейк блэк ангус из молодого ягнёнка мраморная говядина" width="68" height="68" />
+              <div class="details-section__info row__body">
+                <h3 class="details-section__name row__name title">
+                  Тибон рибай стейк блэк ангус из&nbsp;молодого ягнёнка мраморная говядина
+                </h3>
+                <span class="details-section__price">200&nbsp;c &middot; 2&nbsp;шт.</span>
+              </div>
+              <div class="details-section__action row__action ">
+                <span class="details-section__total">400&nbsp;с</span>
+              </div>
+            </li>
+
+            <li class="details-section__item row">
+              <img class="details-section__img row__media" src="./img/hot_dishes_3.png" alt="Тропиканка" width="68"
+                height="68" />
+              <div class="details-section__info row__body">
+                <h3 class="details-section__name title row__name">Тропиканка</h3>
+                <span class="details-section__price">200&nbsp;c &middot; 2&nbsp;шт.</span>
+              </div>
+              <div class="details-section__action row__action ">
+                <span class="details-section__total">400&nbsp;с</span>
+              </div>
+            </li>
+
+            <li class="details-section__item row">
+              <img class="details-section__img row__media" src="./img/hot_dishes_3.png" alt="Чизбургер с курицей"
+                width="68" height="68" />
+              <div class="details-section__info row__body">
+                <h3 class="details-section__name row__name title">Чизбургер с курицей</h3>
+                <span class="details-section__price">200&nbsp;c &middot; 2&nbsp;шт.</span>
+              </div>
+              <div class="details-section__action row__action">
+                <span class="details-section__total">400&nbsp;с</span>
+              </div>
+            </li>
+            <li class="details-section__item row">
+              <img class="details-section__img row__media" src="./img/salad_1.png" alt="Бургер говяжий" width="68"
+                height="68" />
+              <div class="details-section__info row__body">
+                <h3 class="details-section__name title row__name">Бургер говяжий</h3>
+                <span class="details-section__price">200&nbsp;c &middot; 2&nbsp;шт.</span>
+              </div>
+              <div class="details-section__action row__action">
+                <span class="details-section__total">400&nbsp;с</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="payment-section">
+      <button class="payment-section__btn btn-primary btn-reset">
+        Оплатить · 1500 с
+      </button>
+    </section>
+
+  </main>
+
+</body>
+
+</html>

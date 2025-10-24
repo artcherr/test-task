@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Меню</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap" rel="stylesheet">
+  <!-- оставляю порядок подключений как у тебя -->
+  <link rel="stylesheet" href="./css/media.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/normalize.css">
+</head>
+
+<body>
+
+  <div style="height: 65px;"></div>
+
+  <header class="menu-header">
+    <div class="menu-header__bar appbar">
+      <button class="menu-header__btn menu-header__btn--back appbar__btn btn-reset" aria-label="Назад">
+        <svg class="menu-header__icon appbar__icon" width="16" height="14" viewBox="0 0 16 14" fill="none"
+          xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M6.36904 0.224373C6.76184 -0.0959775 7.34084 -0.0733776 7.70694 0.292732C8.07304 0.658852 8.09564 1.23785 7.77534 1.63063L7.70694 1.7068L3.41398 5.9998H14.9999L15.1024 6.0046C15.6065 6.056 15.9999 6.4821 15.9999 6.9998C15.9999 7.5174 15.6065 7.9436 15.1024 7.9949L14.9999 7.9998H3.41398L7.70694 12.2927L7.77534 12.3689C8.09564 12.7617 8.07304 13.3407 7.70694 13.7068C7.34084 14.0729 6.76184 14.0955 6.36904 13.7752L6.29284 13.7068L0.292879 7.7068C-0.0976312 7.3163 -0.0976213 6.6833 0.292879 6.2927L6.29284 0.292732L6.36904 0.224373Z"
+            fill="#828899" />
+        </svg>
+      </button>
+
+      <h1 class="menu-header__title appbar__title title">Меню</h1>
+
+      <button class="menu-header__btn menu-header__btn--search appbar__btn btn-reset" aria-label="Поиск">
+        <svg class="menu-header__icon appbar__icon" width="20" height="20" viewBox="0 0 20 20" fill="none"
+          xmlns="http://www.w3.org/2000/svg">
+          <path fill-rule="evenodd" clip-rule="evenodd"
+            d="M9 0C4.02944 0 0 4.02944 0 9C0 13.9706 4.02944 18 9 18C11.125 18 13.078 17.2635 14.6177 16.0319L18.2929 19.7071C18.6834 20.0976 19.3166 20.0976 19.7071 19.7071C20.0976 19.3166 20.0976 18.6834 19.7071 18.2929L16.0319 14.6177C17.2635 13.078 18 11.125 18 9C18 4.02944 13.9706 0 9 0ZM2 9C2 5.13401 5.13401 2 9 2C12.866 2 16 5.13401 16 9C16 12.866 12.866 16 9 16C5.13401 16 2 12.866 2 9Z"
+            fill="#828899" />
+        </svg>
+      </button>
+    </div>
+
+    <nav class="menu-header__nav menu-chips chips" aria-label="Категории">
+      <ul class="menu-chips__list chips__list list-reset">
+        <li class="menu-chips__item"><button class="menu-chips__btn chips__btn btn-reset">Салаты</button></li>
+        <li class="menu-chips__item"><button class="menu-chips__btn chips__btn btn-reset">Горячие блюда</button></li>
+        <li class="menu-chips__item"><button class="menu-chips__btn chips__btn btn-reset">Шашлык</button></li>
+        <li class="menu-chips__item"><button class="menu-chips__btn chips__btn btn-reset">Гарниры</button></li>
+        <li class="menu-chips__item"><button class="menu-chips__btn chips__btn btn-reset">Салаты</button></li>
+        <li class="menu-chips__item"><button class="menu-chips__btn chips__btn btn-reset">Горячие блюда</button></li>
+        <li class="menu-chips__item"><button class="menu-chips__btn chips__btn btn-reset">Шашлык</button></li>
+        <li class="menu-chips__item"><button class="menu-chips__btn chips__btn btn-reset">Гарниры</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="menu-content page-content">
+    <section class="menu-section section">
+      <div class="title-wrapepr section__header">
+        <h2 class="menu-section__title section__title title">Салаты</h2>
+      </div>
+      <div class="menu-section__container section__container">
+        <div class="menu-section__wrap">
+          <ul class="menu-section__list list-rows list-reset">
+            <li class="menu-section__item row">
+              <img class="menu-section__img row__media" src="./img/salad_1.png" alt="Тропиканка" width="68" height="68" />
+              <div class="menu-section__info row__body">
+                <h3 class="menu-section__name row__name title">Тропиканка</h3>
+                <span class="menu-section__price row__price">200&nbsp;с</span>
+              </div>
+              <div class="menu-section__action row__action">
+                <button class="menu-section__add btn-add btn-reset" aria-label="Добавить в корзину">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M7.001 15.0019V9.00191H1C0.44772 9.00191 0 8.55421 0 8.00191C0 7.44971 0.44772 7.00191 1 7.00191H7.001V1C7.001 0.44772 7.4487 0 8.001 0C8.5533 1e-05 9.001 0.44772 9.001 1V7.00191H15.002L15.1045 7.00681C15.6086 7.05821 16.002 7.48431 16.002 8.00191C16.002 8.51961 15.6086 8.94571 15.1045 8.99711L15.002 9.00191H9.001V15.0019C9.001 15.5542 8.5533 16.0019 8.001 16.0019C7.4487 16.0019 7.001 15.5542 7.001 15.0019Z"
+                      fill="#FF4C6A" />
+                  </svg>
+                </button>
+              </div>
+            </li>
+
+            <li class="menu-section__item menu-section__item--qty row">
+              <img class="menu-section__img row__media" src="./img/salad_2.png" alt="Имбирный дофу" width="68" height="68" />
+              <div class="menu-section__info row__body">
+                <h3 class="menu-section__name row__name title">Имбирный дуфу</h3>
+                <span class="menu-section__price row__price">200&nbsp;с</span>
+              </div>
+              <div class="menu-section__action row__action">
+                <div class="counter" role="group" aria-label="Количество">
+                  <button class="counter__btn counter__btn--dec btn-reset" aria-label="Убавить"><svg width="16"
+                      height="2" viewBox="0 0 16 2" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M1 2V1.99809L15.002 2L15.1045 1.9952C15.6086 1.9438 16.002 1.5177 16.002 1C16.002 0.4824 15.6086 0.0563 15.1045 0.00489998L15.002 0H1C0.44772 0 0 0.4478 0 1C0 1.5523 0.44772 2 1 2Z"
+                        fill="#FF4C6A" />
+                    </svg>
+                  </button>
+                  <span class="counter__value" aria-live="polite">1</span>
+                  <button class="counter__btn counter__btn--inc btn-reset" aria-label="Добавить"><svg width="16"
+                      height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M7.001 15.0019V9.00191H1C0.44772 9.00191 0 8.55421 0 8.00191C0 7.44971 0.44772 7.00191 1 7.00191H7.001V1C7.001 0.44772 7.4487 0 8.001 0C8.5533 1e-05 9.001 0.44772 9.001 1V7.00191H15.002L15.1045 7.00681C15.6086 7.05821 16.002 7.48431 16.002 8.00191C16.002 8.51961 15.6086 8.94571 15.1045 8.99711L15.002 9.00191H9.001V15.0019C9.001 15.5542 8.5533 16.0019 8.001 16.0019C7.4487 16.0019 7.001 15.5542 7.001 15.0019Z"
+                        fill="#FF4C6A" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </li>
+
+            <li class="menu-section__item row">
+              <img class="menu-section__img row__media" src="./img/salad_1.png" alt="Тропиканка" width="68" height="68" />
+              <div class="menu-section__info row__body">
+                <h3 class="menu-section__name row__name title">Тропиканка</h3>
+                <span class="menu-section__price row__price">200&nbsp;с</span>
+              </div>
+              <div class="menu-section__action row__action">
+                <button class="menu-section__add btn-add btn-reset" aria-label="Добавить в корзину">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M7.001 15.0019V9.00191H1C0.44772 9.00191 0 8.55421 0 8.00191C0 7.44971 0.44772 7.00191 1 7.00191H7.001V1C7.001 0.44772 7.4487 0 8.001 0C8.5533 1e-05 9.001 0.44772 9.001 1V7.00191H15.002L15.1045 7.00681C15.6086 7.05821 16.002 7.48431 16.002 8.00191C16.002 8.51961 15.6086 8.94571 15.1045 8.99711L15.002 9.00191H9.001V15.0019C9.001 15.5542 8.5533 16.0019 8.001 16.0019C7.4487 16.0019 7.001 15.5542 7.001 15.0019Z"
+                      fill="#FF4C6A" />
+                  </svg>
+                </button>
+              </div>
+            </li>
+
+            <li class="menu-section__item row">
+              <img class="menu-section__img row__media" src="./img/salad_2.png" alt="Имбирный дуфу" width="68" height="68" />
+              <div class="menu-section__info row__body">
+                <h3 class="menu-section__name row__name title">Имбирный дуфу</h3>
+                <span class="menu-section__price row__price">200&nbsp;с</span>
+              </div>
+              <div class="menu-section__action row__action">
+                <button class="menu-section__add btn-add btn-reset" aria-label="Добавить в корзину">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M7.001 15.0019V9.00191H1C0.44772 9.00191 0 8.55421 0 8.00191C0 7.44971 0.44772 7.00191 1 7.00191H7.001V1C7.001 0.44772 7.4487 0 8.001 0C8.5533 1e-05 9.001 0.44772 9.001 1V7.00191H15.002L15.1045 7.00681C15.6086 7.05821 16.002 7.48431 16.002 8.00191C16.002 8.51961 15.6086 8.94571 15.1045 8.99711L15.002 9.00191H9.001V15.0019C9.001 15.5542 8.5533 16.0019 8.001 16.0019C7.4487 16.0019 7.001 15.5542 7.001 15.0019Z"
+                      fill="#FF4C6A" />
+                  </svg>
+                </button>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section section">
+      <div class="title-wrapepr section__header">
+        <h2 class="menu-section__title section__title title">Горячие блюда</h2>
+      </div>
+      <div class="menu-section__container section__container">
+        <div class="menu-section__wrap">
+          <ul class="menu-section__list list-rows list-reset">
+            <li class="menu-section__item row">
+              <img class="menu-section__img row__media" src="./img/hot_dishes_1.png" alt="Тропиканка" width="68" height="68" />
+              <div class="menu-section__info row__body">
+                <h3 class="menu-section__name row__name title">Тропиканка</h3>
+                <span class="menu-section__price row__price">200&nbsp;с</span>
+              </div>
+              <div class="menu-section__action row__action">
+                <button class="menu-section__add btn-add btn-reset" aria-label="Добавить в корзину">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M7.001 15.0019V9.00191H1C0.44772 9.00191 0 8.55421 0 8.00191C0 7.44971 0.44772 7.00191 1 7.00191H7.001V1C7.001 0.44772 7.4487 0 8.001 0C8.5533 1e-05 9.001 0.44772 9.001 1V7.00191H15.002L15.1045 7.00681C15.6086 7.05821 16.002 7.48431 16.002 8.00191C16.002 8.51961 15.6086 8.94571 15.1045 8.99711L15.002 9.00191H9.001V15.0019C9.001 15.5542 8.5533 16.0019 8.001 16.0019C7.4487 16.0019 7.001 15.5542 7.001 15.0019Z"
+                      fill="#FF4C6A" />
+                  </svg>
+                </button>
+              </div>
+            </li>
+
+            <li class="menu-section__item row">
+              <img class="menu-section__img row__media" src="./img/hot_dishes_3.png" alt="Чизбургер с курицей" width="68"
+                height="68" />
+              <div class="menu-section__info row__body">
+                <h3 class="menu-section__name row__name title">Чизбургер с курицей</h3>
+                <span class="menu-section__price row__price">200&nbsp;с</span>
+              </div>
+              <div class="menu-section__action row__action">
+                <button class="menu-section__add btn-add btn-reset" aria-label="Добавить в корзину">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M7.001 15.0019V9.00191H1C0.44772 9.00191 0 8.55421 0 8.00191C0 7.44971 0.44772 7.00191 1 7.00191H7.001V1C7.001 0.44772 7.4487 0 8.001 0C8.5533 1e-05 9.001 0.44772 9.001 1V7.00191H15.002L15.1045 7.00681C15.6086 7.05821 16.002 7.48431 16.002 8.00191C16.002 8.51961 15.6086 8.94571 15.1045 8.99711L15.002 9.00191H9.001V15.0019C9.001 15.5542 8.5533 16.0019 8.001 16.0019C7.4487 16.0019 7.001 15.5542 7.001 15.0019Z"
+                      fill="#FF4C6A" />
+                  </svg>
+                </button>
+              </div>
+            </li>
+
+            <li class="menu-section__item row">
+              <img class="menu-section__img row__media" src="./img/hot_dishes_3.png" alt="Бургер гоявяжий" width="68"
+                height="68" />
+              <div class="menu-section__info row__body">
+                <h3 class="menu-section__name row__name title">Бургер говяжий</h3>
+                <span class="menu-section__price row__price">200&nbsp;с</span>
+              </div>
+              <div class="menu-section__action row__action">
+                <button class="menu-section__add btn-add btn-reset" aria-label="Добавить в корзину">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M7.001 15.0019V9.00191H1C0.44772 9.00191 0 8.55421 0 8.00191C0 7.44971 0.44772 7.00191 1 7.00191H7.001V1C7.001 0.44772 7.4487 0 8.001 0C8.5533 1e-05 9.001 0.44772 9.001 1V7.00191H15.002L15.1045 7.00681C15.6086 7.05821 16.002 7.48431 16.002 8.00191C16.002 8.51961 15.6086 8.94571 15.1045 8.99711L15.002 9.00191H9.001V15.0019C9.001 15.5542 8.5533 16.0019 8.001 16.0019C7.4487 16.0019 7.001 15.5542 7.001 15.0019Z"
+                      fill="#FF4C6A" />
+                  </svg>
+                </button>
+              </div>
+            </li>
+
+            <li class="menu-section__item row">
+              <img class="menu-section__img row__media" src="./img/hot_dishes_2.png"
+                alt="Тибон рибай стейк блэк ангус из молодого ягнёнка мраморная говядина" width="68" height="68" />
+              <div class="menu-section__info row__body">
+                <h3 class="menu-section__name row__name title">
+                  Тибон рибай стейк блэк ангус из&nbsp;молодого ягнёнка мраморная говядина
+                </h3>
+                <span class="menu-section__price row__price">200&nbsp;с</span>
+              </div>
+              <div class="menu-section__action row__action">
+                <button class="menu-section__add btn-add btn-reset" aria-label="Добавить в корзину">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M7.001 15.0019V9.00191H1C0.44772 9.00191 0 8.55421 0 8.00191C0 7.44971 0.44772 7.00191 1 7.00191H7.001V1C7.001 0.44772 7.4487 0 8.001 0C8.5533 1e-05 9.001 0.44772 9.001 1V7.00191H15.002L15.1045 7.00681C15.6086 7.05821 16.002 7.48431 16.002 8.00191C16.002 8.51961 15.6086 8.94571 15.1045 8.99711L15.002 9.00191H9.001V15.0019C9.001 15.5542 8.5533 16.0019 8.001 16.0019C7.4487 16.0019 7.001 15.5542 7.001 15.0019Z"
+                      fill="#FF4C6A" />
+                  </svg>
+                </button>
+              </div>
+            </li>
+            <li class="menu-section__item row">
+              <img class="menu-section__img row__media" src="./img/hot_dishes_1.png" alt="Тропиканка" width="68" height="68" />
+              <div class="menu-section__info row__body">
+                <h3 class="menu-section__name row__name title">Тропиканка</h3>
+                <span class="menu-section__price row__price">200&nbsp;с</span>
+              </div>
+              <div class="menu-section__action row__action">
+                <button class="menu-section__add btn-add btn-reset" aria-label="Добавить в корзину">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M7.001 15.0019V9.00191H1C0.44772 9.00191 0 8.55421 0 8.00191C0 7.44971 0.44772 7.00191 1 7.00191H7.001V1C7.001 0.44772 7.4487 0 8.001 0C8.5533 1e-05 9.001 0.44772 9.001 1V7.00191H15.002L15.1045 7.00681C15.6086 7.05821 16.002 7.48431 16.002 8.00191C16.002 8.51961 15.6086 8.94571 15.1045 8.99711L15.002 9.00191H9.001V15.0019C9.001 15.5542 8.5533 16.0019 8.001 16.0019C7.4487 16.0019 7.001 15.5542 7.001 15.0019Z"
+                      fill="#FF4C6A" />
+                  </svg>
+                </button>
+              </div>
+            </li>
+
+            <li class="menu-section__item row">
+              <img class="menu-section__img row__media" src="./img/hot_dishes_3.png" alt="Чизбургер с курицей" width="68"
+                height="68" />
+              <div class="menu-section__info row__body">
+                <h3 class="menu-section__name row__name title">Чизбургер с курицей</h3>
+                <span class="menu-section__price row__price">200&nbsp;с</span>
+              </div>
+              <div class="menu-section__action row__action">
+                <button class="menu-section__add btn-add btn-reset" aria-label="Добавить в корзину">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M7.001 15.0019V9.00191H1C0.44772 9.00191 0 8.55421 0 8.00191C0 7.44971 0.44772 7.00191 1 7.00191H7.001V1C7.001 0.44772 7.4487 0 8.001 0C8.5533 1e-05 9.001 0.44772 9.001 1V7.00191H15.002L15.1045 7.00681C15.6086 7.05821 16.002 7.48431 16.002 8.00191C16.002 8.51961 15.6086 8.94571 15.1045 8.99711L15.002 9.00191H9.001V15.0019C9.001 15.5542 8.5533 16.0019 8.001 16.0019C7.4487 16.0019 7.001 15.5542 7.001 15.0019Z"
+                      fill="#FF4C6A" />
+                  </svg>
+                </button>
+              </div>
+            </li>
+
+            <li class="menu-section__item row">
+              <img class="menu-section__img row__media" src="./img/hot_dishes_3.png" alt="Бургер гоявяжий" width="68"
+                height="68" />
+              <div class="menu-section__info row__body">
+                <h3 class="menu-section__name row__name title">Бургер говяжий</h3>
+                <span class="menu-section__price row__price">200&nbsp;с</span>
+              </div>
+              <div class="menu-section__action row__action">
+                <button class="menu-section__add btn-add btn-reset" aria-label="Добавить в корзину">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M7.001 15.0019V9.00191H1C0.44772 9.00191 0 8.55421 0 8.00191C0 7.44971 0.44772 7.00191 1 7.00191H7.001V1C7.001 0.44772 7.4487 0 8.001 0C8.5533 1e-05 9.001 0.44772 9.001 1V7.00191H15.002L15.1045 7.00681C15.6086 7.05821 16.002 7.48431 16.002 8.00191C16.002 8.51961 15.6086 8.94571 15.1045 8.99711L15.002 9.00191H9.001V15.0019C9.001 15.5542 8.5533 16.0019 8.001 16.0019C7.4487 16.0019 7.001 15.5542 7.001 15.0019Z"
+                      fill="#FF4C6A" />
+                  </svg>
+                </button>
+              </div>
+            </li>
+
+            <li class="menu-section__item row">
+              <img class="menu-section__img row__media" src="./img/hot_dishes_2.png"
+                alt="Тибон рибай стейк блэк ангус из молодого ягнёнка мраморная говядина" width="68" height="68" />
+              <div class="menu-section__info row__body">
+                <h3 class="menu-section__name row__name title">
+                  Тибон рибай стейк блэк ангус из&nbsp;молодого ягнёнка мраморная говядина
+                </h3>
+                <span class="menu-section__price row__price">200&nbsp;с</span>
+              </div>
+              <div class="menu-section__action row__action">
+                <button class="menu-section__add btn-add btn-reset" aria-label="Добавить в корзину">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M7.001 15.0019V9.00191H1C0.44772 9.00191 0 8.55421 0 8.00191C0 7.44971 0.44772 7.00191 1 7.00191H7.001V1C7.001 0.44772 7.4487 0 8.001 0C8.5533 1e-05 9.001 0.44772 9.001 1V7.00191H15.002L15.1045 7.00681C15.6086 7.05821 16.002 7.48431 16.002 8.00191C16.002 8.51961 15.6086 8.94571 15.1045 8.99711L15.002 9.00191H9.001V15.0019C9.001 15.5542 8.5533 16.0019 8.001 16.0019C7.4487 16.0019 7.001 15.5542 7.001 15.0019Z"
+                      fill="#FF4C6A" />
+                  </svg>
+                </button>
+              </div>
+            </li>
+
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="confirm-section confirm">
+      <button class="confirm-section__btn btn-primary btn-reset">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M8.14258 3.23529C8.42678 2.7619 9.04115 2.60844 9.51465 2.89252C9.98809 3.17669 10.1415 3.79107 9.85742 4.26459L7.91699 7.49994H16.083L14.1426 4.26459C13.8585 3.79106 14.0119 3.17669 14.4854 2.89252C14.9589 2.60846 15.5732 2.7619 15.8574 3.23529L18.416 7.49994H22.25C22.8023 7.49994 23.25 7.94766 23.25 8.49994C23.25 9.05222 22.8023 9.49994 22.25 9.49994H22.0938L20.5186 18.952C20.2975 20.2779 19.1498 21.2497 17.8057 21.2499H6.19434C4.85019 21.2497 3.70246 20.2779 3.48145 18.952L1.90625 9.49994H1.75C1.19772 9.49994 0.75 9.05222 0.75 8.49994C0.75 7.94766 1.19772 7.49994 1.75 7.49994H5.58398L8.14258 3.23529ZM8 11.7499C7.58595 11.7501 7.25 12.0858 7.25 12.4999V16.4999C7.25 16.914 7.58595 17.2497 8 17.2499C8.41404 17.2497 8.75 16.914 8.75 16.4999V12.4999C8.75 12.0858 8.41404 11.7501 8 11.7499ZM12 11.7499C11.5859 11.7501 11.25 12.0858 11.25 12.4999V16.4999C11.25 16.914 11.5859 17.2497 12 17.2499C12.414 17.2497 12.75 16.914 12.75 16.4999V12.4999C12.75 12.0858 12.414 11.7501 12 11.7499ZM16 11.7499C15.5859 11.7501 15.25 12.0858 15.25 12.4999V16.4999C15.25 16.914 15.5859 17.2497 16 17.2499C16.414 17.2497 16.75 16.914 16.75 16.4999V12.4999C16.75 12.0858 16.414 11.7501 16 11.7499Z"
+            fill="white" />
+        </svg>
+        Корзина: 9&nbsp;позиций
+      </button>
+    </section>
+
+  </main>
+
+</body>
+</html>

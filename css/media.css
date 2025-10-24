@@ -1,0 +1,21 @@
+@media (min-width: 768px) {
+  :root{ --appbar-h: 85px; }
+  .appbar__title { font-size: 22px; }
+  .chips__btn { font-size: 15px; padding: 10px 16px; }
+  .section__container { max-width: 850px; }
+  .section__title { font-size: 24px; }
+  .page-content { padding: 0 50px; }
+}
+
+
+@media (min-width: 1200px) {
+  .appbar,
+  .chips,
+  .page-content {
+    max-width: 960px;
+    margin: 0 auto 9px auto;
+    padding: 0;
+  }
+  .section__container { max-width: 100%; }
+  .section__title { font-size: 26px; }
+}
